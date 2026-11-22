@@ -217,7 +217,7 @@ This project demonstrates practical implementation of:
 Passionate about
 
 - 🤖 Machine Learning
-- 🧠 Artificial Intelligence
+- 🧠 Artificial Intelligence 
 - 🌐 Full Stack Development
 - 📊 Data Science
 - 🚀 Open Source 
