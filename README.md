@@ -228,6 +228,6 @@ Passionate about
 
 ## ⭐ If you found this project helpful, consider giving it a Star!      
 
-### Made with ❤️ using Python, Flask, Scikit-Learn & Machine Learning
+### Made with ❤️ using Python, Flask, Scikit-Learn & Machine Learning 
 
 </div>
