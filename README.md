@@ -56,7 +56,7 @@ This project is ideal for beginners who want to learn how to build, train, save,
 - Clean Medical Dashboard 
 - Easy-to-Use Form
 - Real-Time Prediction
-- Mobile-Friendly Design
+- Mobile-Friendly Design 
 - Beginner-Friendly Interface
 
 ---
