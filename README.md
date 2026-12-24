@@ -42,7 +42,7 @@ This project is ideal for beginners who want to learn how to build, train, save,
 
 - Flask Backend
 - Responsive User Interface 
-- Instant Disease Prediction
+- Instant Disease Prediction 
 - Confidence Percentage 
 - Model Accuracy Display 
 - Input Validation
