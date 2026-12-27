@@ -187,7 +187,7 @@ Possible outcomes include:
 - 🌐 REST API using FastAPI
 - 🤖 Deep Learning Integration
 - 📱 Mobile Application
-- 📂 Patient History Dashboard
+- 📂 Patient History Dashboard 
 - 📄 PDF Medical Report Generation
 
 ---
